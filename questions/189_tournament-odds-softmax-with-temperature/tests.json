@@ -1,0 +1,26 @@
+[
+  {
+    "test": "print(tournament_odds([9000, 8000, 7000], 1000))",
+    "expected_output": "[0.6652, 0.2447, 0.09]"
+  },
+  {
+    "test": "print(tournament_odds([9000, 8000, 7000], 100))",
+    "expected_output": "[1.0, 0.0, 0.0]"
+  },
+  {
+    "test": "print(tournament_odds([9000, 8000, 7000], 100000))",
+    "expected_output": "[0.3367, 0.3333, 0.33]"
+  },
+  {
+    "test": "print(tournament_odds([5, 5, 5], 1))",
+    "expected_output": "[0.3333, 0.3333, 0.3333]"
+  },
+  {
+    "test": "print(tournament_odds([1000, 0], 1))",
+    "expected_output": "[1.0, 0.0]"
+  },
+  {
+    "test": "print(tournament_odds([2, 1], 0.5))",
+    "expected_output": "[0.8808, 0.1192]"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "input": "tournament_odds([9000, 8000, 7000], 1000)",
+  "output": "[0.6652, 0.2447, 0.09]",
+  "reasoning": "Dividing each power level by the chaos (1000) gives [9, 8, 7]. Applying softmax: the champion wins 66.52% of the time, but the underdog still pulls off the upset 9% of the time."
+}
